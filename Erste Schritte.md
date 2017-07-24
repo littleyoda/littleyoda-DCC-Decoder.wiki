@@ -1,0 +1,50 @@
+# Erste Schritte
+
+Die Seite soll euch bei den ersten Schritten unterstützen.
+
+# Hardware
+Für die ersten Schritte, benötigt ihr eine ESP8266-Platine und ein passenden USB-Kabel.
+
+Ich empfehle entweder [Nodemcu V2(*)](http://s.click.aliexpress.com/e/rnqr7AI) or [D1 Mini(*)](http://s.click.aliexpress.com/e/nuzRzJ2), die für wenige Euros in Asien bestellt werden können.
+
+# Software
+Sofern ihr nicht selber am Framework [entwickelt](Entwicklungsumgebung) wollt, braucht ihr zum einen ein Programm zu Flashen (also zum übertragen des Codes auf den ESP8266) und ein Programm mit dem ihr die Debug-Ausgabe des Boards euch anzeigen lassen kann.
+
+Zum Flashen kann der NodeMCU-flasher genutzt werden.
+Download:[Windows 32](https://github.com/nodemcu/nodemcu-flasher/tree/master/Win32/Release), [Windows 64](https://github.com/nodemcu/nodemcu-flasher/tree/master/Win64/Release)
+
+Für den Zugriff auf die Debug-Ausgaben kann Putty genutzt werden:
+[Download](https://www.chiark.greenend.org.uk/~sgtatham/putty/)
+
+Das eigentliche Programm (BIN-Datei), welches mit Hilfe des Flash-Programmes, auf den ESP8266 übertragen wird, kann man mit genügend Vorwissen [selber kompilieren](Entwicklungsumgebung) oder einfacher einfach bei mir per E-Mails **unter Angabe des genutztes Boards** [anfordern](https://www.open4me.de/index.php/impressum/).
+
+Außerdem werden noch die beiden Dateien css.css und milligram.min.css benötigt, die [hier heruntergeladen](https://github.com/littleyoda/littleyoda-DCC-Decoder/tree/master/upload) werden können.
+
+# Flashen
+
+Nur das ESP8266-Board (ohne weitere Platinen oder ähnliches) wird an den Rechner angeschlossen und anschließend NodeMCU-Flasher gestartet.
+
+**TODO: Erklärung, des Flashvoganges**
+
+Nach dem ersten erfolgreichen Flashen wird erstmal knapp eine halbe Minute abgewartet. In dieser Zeit formatiert der ESP8266 seinen eingebauten Datenspeicher.
+
+# Erste Kontaktaufnahme
+Die erste Kontaktaufnahme erfolgt über WLAN. Nachdem der ESP8266 fertig ist und ggf. einmal neu gestartet wurde (USB-Kabel raus/rein), sollte er ein eigenes WLAN mit dem Namen "HALLO WORLD" aufspannen. Verbindet euch bitte mit diesem WLAN und gebt in einem Browser die folgende Adresse ein "192.168.4.1". Danach solltet ihr eine Webseite der folgenden Art sehen:
+![](img/ohneCSS.png)
+
+Anschließend müssen die Dateien css.css und hochgeladen werden.
+Hierzu muss das Ordnersymbol angeklickt werden:
+![](img/ohneCSSList.png) 
+
+Anschließend für beide Dateien jeweils einmal auf "Datei auswählen" klicken, die entsprechende Datei auswählen und auf "Send" klicken.
+
+Die Hauptseite "192.168.4.1" sollte anschließend so aussehen:
+![](img/mitCSS.png)
+
+# Kontaktaufnahme über die serielle Schnittstelle
+Um bei evtl. Problemen vorbereitet zu sein, solltet ihr jetzt versuchen, über Putty eine Verbindung zum ESP8266 aufzubauen.
+
+**TODO: Ausführliche Erklärung; Wenn man ein d in Putty sendet, sollten Debug Informationen angezeigt werden; 115200 Baud**
+
+# Konfigurieren
+In diesem Zustand kann der ESP8266 noch nicht viel. Als nächstes muss die Konfigurations-Datei hochgeladen werden.
