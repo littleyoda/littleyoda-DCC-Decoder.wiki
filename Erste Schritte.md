@@ -8,7 +8,7 @@ Für die ersten Schritte, benötigt ihr eine ESP8266-Platine und ein passenden U
 Ich empfehle entweder [Nodemcu V2(*)](http://s.click.aliexpress.com/e/rnqr7AI) or [D1 Mini(*)](http://s.click.aliexpress.com/e/nuzRzJ2), die für wenige Euros in Asien bestellt werden können.
 
 # Software
-Sofern ihr nicht selber am Framework [entwickelt](Entwicklungsumgebung) wollt, braucht ihr zum einen ein Programm zu Flashen (also zum übertragen des Codes auf den ESP8266) und ein Programm mit dem ihr die Debug-Ausgabe des Boards euch anzeigen lassen kann.
+Sofern ihr nicht selber am Framework [entwickelt](Entwicklungsumgebung) wollt, braucht ihr zum einen ein Programm zu Flashen (also zum Übertragen des Codes auf den ESP8266) und ein Programm mit dem ihr die Debug-Ausgabe des Boards euch anzeigen lassen kann.
 
 Zum Flashen kann der NodeMCU-flasher genutzt werden.
 Download:[Windows 32](https://github.com/nodemcu/nodemcu-flasher/tree/master/Win32/Release), [Windows 64](https://github.com/nodemcu/nodemcu-flasher/tree/master/Win64/Release)
@@ -24,9 +24,16 @@ Außerdem werden noch die beiden Dateien css.css und milligram.min.css benötigt
 
 Nur das ESP8266-Board (ohne weitere Platinen oder ähnliches) wird an den Rechner angeschlossen und anschließend NodeMCU-Flasher gestartet.
 
-**TODO: Erklärung, des Flashvoganges**
+Nach dem Starten muss als erstes die richtige BIN-Datei ausgewählt werden:
+![](img/FlasherConfigured.jpg)
 
-Nach dem ersten erfolgreichen Flashen wird erstmal knapp eine halbe Minute abgewartet. In dieser Zeit formatiert der ESP8266 seinen eingebauten Datenspeicher.
+Danach kann mit dem Flashen begonnen werden, in dem auf den "Flash"-Button geklickt wird.
+![](img/FlasherReadyToGo.JPG)
+
+Wenn das Flashen erfolgreich durchgeführt wurde, solltet ihr folgende Meldung sehen (MAC-Adresse können natürlich abweichen):
+![](img/FlasherFlashedOK.JPG)
+
+Wartet nach dem ersten erfolgreichen Flashen erstmal knapp eine halbe Minute ab. In dieser Zeit formatiert der ESP8266 seinen eingebauten Datenspeicher.
 
 # Erste Kontaktaufnahme
 Die erste Kontaktaufnahme erfolgt über WLAN. Nachdem der ESP8266 fertig ist und ggf. einmal neu gestartet wurde (USB-Kabel raus/rein), sollte er ein eigenes WLAN mit dem Namen "HALLO WORLD" aufspannen. Verbindet euch bitte mit diesem WLAN und gebt in einem Browser die folgende Adresse ein "192.168.4.1". Danach solltet ihr eine Webseite der folgenden Art sehen:
@@ -44,7 +51,9 @@ Die Hauptseite "192.168.4.1" sollte anschließend so aussehen:
 # Kontaktaufnahme über die serielle Schnittstelle
 Um bei evtl. Problemen vorbereitet zu sein, solltet ihr jetzt versuchen, über Putty eine Verbindung zum ESP8266 aufzubauen.
 
-**TODO: Ausführliche Erklärung; Wenn man ein d in Putty sendet, sollten Debug Informationen angezeigt werden; 115200 Baud**
+**TODO: Ausführliche Erklärung; 115200 Baud, Wenn man ein d in Putty sendet, sollten Debug Informationen angezeigt werden**
+
+Weitere Informationen über die Debug-Schnittstelle finden sich [hier](DebugSerial)
 
 # Konfigurieren
 In diesem Zustand kann der ESP8266 noch nicht viel. Als nächstes muss die Konfigurations-Datei hochgeladen werden.
