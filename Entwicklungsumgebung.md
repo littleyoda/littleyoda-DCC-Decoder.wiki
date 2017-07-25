@@ -1,5 +1,7 @@
 # Entwicklungsumgebung
 
+Sofern auch die [fertig kompilierten Dateien](https://github.com/littleyoda/littleyoda-DCC-Decoder/releases) nicht reichen oder ihr selber entwickelt möchtet, benötigt ihr eine Entwicklungsumgebung.
+
 Die ArduinoIDE reicht für das kompilieren dieses Frameworks zwar aus, wirklich Spaß damit ein Projekt dieser Größe zu bearbeiten macht es aber nicht. Ich empfehle dann Eclipse aus Entwicklungsumgebung.
 
 ## ArduinoIDE
