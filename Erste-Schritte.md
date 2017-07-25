@@ -16,7 +16,7 @@ Download:[Windows 32](https://github.com/nodemcu/nodemcu-flasher/tree/master/Win
 Für den Zugriff auf die Debug-Ausgaben kann Putty genutzt werden:
 [Download](https://www.chiark.greenend.org.uk/~sgtatham/putty/)
 
-Das eigentliche Programm (BIN-Datei), welches mit Hilfe des Flash-Programmes, auf den ESP8266 übertragen wird, kann man mit genügend Vorwissen [selber kompilieren](Entwicklungsumgebung) oder einfacher einfach bei mir per E-Mails **unter Angabe des genutztes Boards** [anfordern](https://www.open4me.de/index.php/impressum/).
+Das eigentliche Programm (BIN-Datei), welches mit Hilfe des Flash-Programmes, auf den ESP8266 übertragen wird, kann man mit genügend Vorwissen [selber kompilieren](Entwicklungsumgebung) oder einfacher [heruntergeladen](https://github.com/littleyoda/littleyoda-DCC-Decoder/releases) werden.
 
 Außerdem werden noch die beiden Dateien css.css und milligram.min.css benötigt, die [hier heruntergeladen](https://github.com/littleyoda/littleyoda-DCC-Decoder/tree/master/upload) werden können.
 
