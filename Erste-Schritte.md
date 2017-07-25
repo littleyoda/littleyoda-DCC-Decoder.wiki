@@ -5,7 +5,7 @@ Die Seite soll euch bei den ersten Schritten unterstützen.
 # Hardware
 Für die ersten Schritte, benötigt ihr eine ESP8266-Platine und ein passenden USB-Kabel.
 
-Ich empfehle entweder [Nodemcu V2(*)](http://s.click.aliexpress.com/e/rnqr7AI) or [D1 Mini(*)](http://s.click.aliexpress.com/e/nuzRzJ2), die für wenige Euros in Asien bestellt werden können.
+Ich empfehle entweder den [Nodemcu V2(*)](http://s.click.aliexpress.com/e/rnqr7AI) oder den [D1 Mini(*)](http://s.click.aliexpress.com/e/nuzRzJ2), die für wenige Euros in Asien bestellt werden können.
 
 # Software
 Sofern ihr nicht selber am Framework [entwickelt](Entwicklungsumgebung) wollt, braucht ihr zum einen ein Programm zu Flashen (also zum Übertragen des Codes auf den ESP8266) und ein Programm mit dem ihr die Debug-Ausgabe des Boards euch anzeigen lassen kann.
@@ -24,13 +24,19 @@ Außerdem werden noch die beiden Dateien css.css und milligram.min.css benötigt
 
 Nur das ESP8266-Board (ohne weitere Platinen oder ähnliches) wird an den Rechner angeschlossen und anschließend NodeMCU-Flasher gestartet.
 
+
 Nach dem Starten muss als erstes die richtige BIN-Datei ausgewählt werden:
+
 ![](img/FlasherConfigured.jpg)
 
+
 Danach kann mit dem Flashen begonnen werden, in dem auf den "Flash"-Button geklickt wird.
+
 ![](img/FlasherReadyToGo.JPG)
 
+
 Wenn das Flashen erfolgreich durchgeführt wurde, solltet ihr folgende Meldung sehen (MAC-Adresse können natürlich abweichen):
+
 ![](img/FlasherFlashedOK.JPG)
 
 Wartet nach dem ersten erfolgreichen Flashen erstmal knapp eine halbe Minute ab. In dieser Zeit formatiert der ESP8266 seinen eingebauten Datenspeicher.
