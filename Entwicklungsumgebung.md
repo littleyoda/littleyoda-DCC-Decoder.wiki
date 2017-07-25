@@ -1,6 +1,6 @@
 # Entwicklungsumgebung
 
-Die ArduinoIDE reicht für das kompilieren dieses Frameworks zwar aus, wirklich Spass damit ein Projekt dieser Größe zu bearbeiten macht es aber nicht. 
+Die ArduinoIDE reicht für das kompilieren dieses Frameworks zwar aus, wirklich Spaß damit ein Projekt dieser Größe zu bearbeiten macht es aber nicht. Ich empfehle dann Eclipse aus Entwicklungsumgebung.
 
 ## ArduinoIDE
 Auf der Arduino Webseite gibt es eine [Installationsanleitung](https://www.arduino.cc/en/Guide/Windows). Bitte beachtet, dass auch Java installiert sein muss.
