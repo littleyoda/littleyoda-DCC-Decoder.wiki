@@ -5,7 +5,7 @@ Die Seite soll euch bei den ersten Schritten unterstützen.
 # Hardware
 Für die ersten Schritte, benötigt ihr eine ESP8266-Platine und ein passenden USB-Kabel.
 
-Ich empfehle entweder den [Nodemcu V2(*)](http://s.click.aliexpress.com/e/rnqr7AI) oder den [D1 Mini(*)](http://s.click.aliexpress.com/e/nuzRzJ2), die für wenige Euros in Asien bestellt werden können.
+Ich empfehle entweder den [Nodemcu V2(*)](http://s.click.aliexpress.com/e/rnqr7AI) oder den [D1 Mini(*)](http://s.click.aliexpress.com/e/nuzRzJ2), die für wenige Euros in Asien bestellt werden können. Je nach Verwendungszweck sind die [Platinen](Platinen) mal auf den Nodemcu und mal auf den D1 Mini auslegt.
 
 # Software
 Sofern ihr nicht selber am Framework [entwickelt](Entwicklungsumgebung) wollt, braucht ihr zum einen ein Programm zu Flashen (also zum Übertragen des Codes auf den ESP8266) und ein Programm mit dem ihr die Debug-Ausgabe des Boards euch anzeigen lassen kann.
@@ -45,7 +45,7 @@ Wartet nach dem ersten erfolgreichen Flashen erstmal knapp eine halbe Minute ab.
 Die erste Kontaktaufnahme erfolgt über WLAN. Nachdem der ESP8266 fertig ist und ggf. einmal neu gestartet wurde (USB-Kabel raus/rein), sollte er ein eigenes WLAN mit dem Namen "HALLO WORLD" aufspannen. Verbindet euch bitte mit diesem WLAN und gebt in einem Browser die folgende Adresse ein "192.168.4.1". Danach solltet ihr eine Webseite der folgenden Art sehen:
 ![](img/ohneCSS.png)
 
-Anschließend müssen die Dateien css.css und hochgeladen werden.
+Anschließend müssen die Dateien css.css und milligram.min.css hochgeladen werden.
 Hierzu muss das Ordnersymbol angeklickt werden:
 ![](img/ohneCSSList.png) 
 
@@ -62,4 +62,5 @@ Um bei evtl. Problemen vorbereitet zu sein, solltet ihr jetzt versuchen, über P
 Weitere Informationen über die Debug-Schnittstelle finden sich [hier](DebugSerial)
 
 # Konfigurieren
-In diesem Zustand kann der ESP8266 noch nicht viel. Als nächstes muss die Konfigurations-Datei hochgeladen werden.
+In diesem Zustand kann der ESP8266 noch nicht viel. Als nächstes muss die Konfigurations-Datei hochgeladen werden. Die Konfiguration ist von dem (Einsatzzweck)[Platine] abhängig. 
+Die jeweilige Konfigurationsdatei (config.json) muss dann analog zu den css.css und milligram.min.css hochgeladen werden. Anschließend muss der Prozessor neu gestartet werden.
