@@ -1,4 +1,4 @@
-Die folgenden Platinen sind im Laufe der Zeit entstanden:
+Die folgenden Platinen bzw. Schaltungsaufbauten sind im Laufe der Zeit entstanden:
 
 # Weichendecoder
 Ein einfacher Weichendecoder, der zwei Weichenmotoren ansteuern kann.
