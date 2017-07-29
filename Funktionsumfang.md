@@ -33,4 +33,4 @@ Andere Zentralen, die über einen Netzwerkanschluss verfügen, können relativ e
     Ansteuerung von Motoren via PWM-Signal. Hierbei ist eine H-Bridge notwendig
 * DCC Signal Generator
 
-    Hierbei wird ein DCC generiert. Um z.B. mit diesem Signal Loks fahren abzusteuern, die eine leistungsfähige H-Bridge notwendig.
+    Hierbei wird ein DCC-Signal generiert; der ESP8266 verwandelt sich somit in eine kleine Art Minizentrale, die komplett in einem Zug eingebaut werden kann. Mit der Kombination Akku, ESP8266, H-Bridge und DCC-Decoder kann man einen autonomen Zug bauen, der weiterhin alle Vorzüge eines DCC-Decoders (z.B. Soundausgabe) bietet.
