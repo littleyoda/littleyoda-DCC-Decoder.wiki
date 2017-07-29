@@ -9,13 +9,13 @@ Die Befehle werden entweder per DCC von den Schienen empfangen oder per WLAN von
 [Konfigfile](https://github.com/littleyoda/littleyoda-DCC-Decoder/tree/master/Config-Templates/WeichenDecoder)
 
 # Lokdekoder 1
-Ein einfacher Lokdekoder, der eine fertige H-Bridge nutzt.
+Ein einfacher Lokdekoder, der eine fertige [H-Bridge](Begriff-H-Bridge) nutzt.
 Die Befehle werden entweder per DCC von den Schienen empfangen oder per WLAN von einer Z21.
 
 [Weitere Informationen](http://spurg.open4me.de/wordpress/786/Lokdekoder)
 
 # Lokdekoder (DRV8870)
-Ein einfacher Lokdekoder, der einen [DRV8870](http://www.ti.com/product/DRV8870) als H-Bridge nutzt.
+Ein einfacher Lokdekoder, der einen [DRV8870](http://www.ti.com/product/DRV8870) als [H-Bridge](Begriff-H-Bridge) nutzt.
 Bedingt durch die Bauform des DRV8870 nicht so ganz einfach zu löten.
 
 [Weitere Informationen](http://gartenbahn-45-mm.phpbb8.de/allgemein-f29/lok-akku-und-wlan-nahtlose-z21-integration-t8336-15.html#p105953)
