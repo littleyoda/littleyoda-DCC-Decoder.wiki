@@ -27,7 +27,7 @@ Nur das ESP8266-Board (ohne weitere Platinen oder ähnliches) wird an den Rechne
 
 Nach dem Starten muss als erstes die richtige BIN-Datei ausgewählt werden:
 
-![](img/FlasherConfigured.jpg)
+<kbd>![](img/FlasherConfigured.jpg)</kbd>
 
 
 Danach kann mit dem Flashen begonnen werden, in dem auf den "Flash"-Button geklickt wird.
