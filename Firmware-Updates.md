@@ -4,7 +4,9 @@ Die hochgeladenen Dateien (config.json, CSS-Datein) bleiben bei diesem Prozess u
 
 Folgende Schritte sind notwendig:
 - [Download](https://github.com/littleyoda/littleyoda-DCC-Decoder/releases) der aktuellen Firmware (Bin-Datei)
-- Über einen Browser auf den ESP826 zugreifen: http://ip-addr/firmware also z.B. http://192.168.0.111/firmware
+- Über einen Browser auf den ESP826 zugreifen
+    - http://ip-addr/firmware also z.B. http://192.168.0.111/firmware
+    - Sofern die Zugangsdaten in den Sourcen nicht geändert wurde, lauten der Username admin und das Password ebenfalls admin
 - Auf Durchsuchen klicken und die Bin-Datei auswählen
 - Anschließend auf Update klicken
 - ca. 30 Sekunden warten
