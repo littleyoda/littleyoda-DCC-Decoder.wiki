@@ -32,27 +32,27 @@ Nach dem Starten muss als erstes die richtige BIN-Datei ausgewählt werden:
 
 Danach kann mit dem Flashen begonnen werden, in dem auf den "Flash"-Button geklickt wird.
 
-![](img/FlasherReadyToGo.JPG)
+<kbd>![](img/FlasherReadyToGo.JPG)</kbd>
 
 
 Wenn das Flashen erfolgreich durchgeführt wurde, solltet ihr folgende Meldung sehen (MAC-Adresse können natürlich abweichen):
 
-![](img/FlasherFlashedOK.JPG)
+<kbd>![](img/FlasherFlashedOK.JPG)</kbd>
 
 Wartet nach dem ersten erfolgreichen Flashen erstmal knapp eine halbe Minute ab. In dieser Zeit formatiert der ESP8266 seinen eingebauten Datenspeicher.
 
 # Erste Kontaktaufnahme
 Die erste Kontaktaufnahme erfolgt über WLAN. Nachdem der ESP8266 fertig ist und ggf. einmal neu gestartet wurde (USB-Kabel raus/rein), sollte er ein eigenes WLAN mit dem Namen "HALLO WORLD" aufspannen. Verbindet euch bitte mit diesem WLAN und gebt in einem Browser die folgende Adresse ein "192.168.4.1". Danach solltet ihr eine Webseite der folgenden Art sehen:
-![](img/ohneCSS.png)
+<kbd>![](img/ohneCSS.png)</kbd>
 
 Anschließend müssen die Dateien css.css und milligram.min.css hochgeladen werden.
 Hierzu muss das Ordnersymbol angeklickt werden:
-![](img/ohneCSSList.png) 
+<kbd>![](img/ohneCSSList.png)</kbd>
 
 Anschließend für beide Dateien jeweils einmal auf "Datei auswählen" klicken, die entsprechende Datei auswählen und auf "Send" klicken.
 
 Die Hauptseite "192.168.4.1" sollte anschließend so aussehen:
-![](img/mitCSS.png)
+<kbd>![](img/mitCSS.png)</kbd>
 
 # Kontaktaufnahme über die serielle Schnittstelle
 Um bei evtl. Problemen vorbereitet zu sein, solltet ihr jetzt versuchen, über Putty eine Verbindung zum ESP8266 aufzubauen.
