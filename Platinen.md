@@ -1,3 +1,6 @@
+Ein Hinweis vorab: 
+Fertige Dekoder oder Bausätze biete ich nicht aus rechtlichen Gründen nicht an. Platinen könnt ihr bei mir gegen Unkostenbeitrag + Porto erhalten und ich bin gerne dabei euch Bezugsquellen für die einzelnen Bauteile zu nennen, wenn es hier Probleme gibt.
+
 Die folgenden Platinen bzw. Schaltungsaufbauten sind im Laufe der Zeit entstanden:
 
 # Weichendecoder
