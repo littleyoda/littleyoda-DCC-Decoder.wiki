@@ -31,6 +31,4 @@ Bedingt durch die Bauform des DRV8870 nicht so ganz einfach zu löten.
 Ein Deocder, der ein DCC Signal generiert, mit denen klassische DCC-Decoder betrieben werden kann.
 Sinnvoll, wenn man auf die Funktionalität von klassischen DCC-Decodern (Sound, ...) nicht verzichten will, aber DCC über Schienen nicht nutzen will.
 
-[Weitere Informationen](http://gartenbahntechnik.de/forum/viewtopic.php?f=22&t=418)
-
-[Konfigfile und weitere Informationen](https://github.com/littleyoda/littleyoda-DCC-Decoder/tree/master/Config-Templates/DCCSignalGenerator)
+[Mehr Informationen](USECASE_DCC_Generator)
