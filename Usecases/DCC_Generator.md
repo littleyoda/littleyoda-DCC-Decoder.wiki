@@ -1,0 +1,61 @@
+# DCC Generierung
+
+In diesem Fall erzeugt der ESP8266 mit Hilfe einer [H-Bridge](Begriff-H-Bridge) ein DCC-Signal mit welchem ein normaler DCC-Decoder gesteuert werden kann.
+
+Die Befehlen können z.B. per WLAN an den ESP8266 verschickt werden, dieser generiert ein DCC-Signal für eine H-Bridge. Mit diesem DCC-Signal wird dann ein klassischer DCC-Decoder angesteuert, der dann den Motor regelt.
+
+Z21 App oder Wlan-Maus => WLAN => ESP8266 => H-Bridge => DCC-Signal => DCC-Decoder => Motor / Sound
+
+
+[Konfigfile](https://github.com/littleyoda/littleyoda-DCC-Decoder/tree/master/Config-Templates/DCCSignalGenerator)
+
+
+## Schaltplan
+
+Die aktuelle Schaltung besteht aus einem NodeMCU (D1 oder ähnliches würde natürlich auch gehen), einer L298N Motor Platine, einem NPN-Transitor (2N2222A), zwei 1k Ohm Widerstände und einem Akku-Pack.
+
+<kbd>![](img/L298nDCC.png)</kbd>
+
+Natürlich können auch andere H-Bridge genutzt werden. Hier muss ggf. noch eine unabhängig 5V Versorgung hinzugefügt werden.
+
+
+## Ansteuerung
+
+Die Lösung kann über 2 Wege gesteuert werden:
+
+* Der Decoder kann sich über WLAN mit einer Z21 verbinden und von dort die Befehle erhalten.
+* Der Decoder kann eine Z21 simulieren und ein WLAN-Netz aufspannen.
+   Anschließend kann man den Decoder direkt und ohne die Notwendigkeit einer Z21 ansteuern. Die Z21-App oder die WLAN-Maus kann zur Steuerung genutzt werden.
+
+## Warum dieser Ansatz?
+
+Zwei Gründe (wovon ich aber nur den ersten wirklich teile)
+
+1. Nutzung von Sound
+
+   Obwohl es auch möglich wäre, Sound über den ESP8266 abzuspielen, ist die Nutzung eines klassischen DCC-Sounddecoder doch sehr viel einfacher.
+
+2. bessere Qualität der Motoransteuerung
+
+   Bei der Nutzung einer einfachen H-Bridge zur Motorsteuerung wird meistens nur ein einfaches lastunabhängiges PWM-Signal generiert. Hier sind die DCC-Decoder deutlich weiter.
+
+
+
+## Technischer Hintergrund
+
+Das Signal wird im ESP8266 über den SPI-Ausgang erzeugt. Dieser Ausgang hat einen Hardware-Buffer, so dass sichergestellt ist, dass das DCC-Timing eingehalten werden. Es wird also immer ein DCC-Paket erzeugt, in das notwendige SPI-Format gewandelt und anschließend in den Hardware-Buffer geschrieben. Bei den ersten Tests stellt sich heraus, dass die SPI-Library beim Senden so lange blockiert, bis das Paket komplett verschickt wurde. Desweiteren blockierte die Library direkt drei GPIO für MISO, MOSI, SCK. Also habe ich die SPI-Library genommen und sie auf das nötigste reduziert. Jetzt wird nur noch ein Pin (13 bzw. D7) genutzt. Dieser Pin ist fest, da er der einzige nutzbare Port mit Hardware-mäßiger SPI Unterstützung ist.
+
+"Halbes" DCC
+An D7 liegt aber nur eine Art "positive Halbwelle" des DCC-Signales an. (siehe das erste Signal in der folgenden Grafik).
+Da das DCC-Signal aber eine Wechselspannung ist, benötigt man aber auch noch die "negative Halbwelle". Aus diesem Grund wird das Signal von D7 einmal über einen Transistor invertiert (siehe zweites Signal).
+An DCC-Paketen wird einmal ein Paket für die Geschwindigkeit und Richtung erzeugt und danach die ganzen Pakete für den Zustand von F0 bis F28.
+
+
+## Prototypen
+Da Julian zur Zeit ausgelastet ist und mich das Technische interessierte, habe ich um die Sourcen gebeten, damit ich es in mein Framework integrieren kann. Nach einigen frustrierenden Abenden habe ich vor ein paar Tagen endlich einen Prototypen zum laufen gebracht und der Motorblock reagierte endlich auf die generierten DCC-Befehle.
+
+
+<kbd>![](http://www.open4me.de/my-content/20170708_DCC_Generator.jpg)</kbd>
+
+[Entwicklungsgeschichte](http://gartenbahntechnik.de/forum/viewtopic.php?f=22&t=418)
+
