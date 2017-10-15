@@ -21,11 +21,7 @@ Die Befehle werden entweder per DCC von den Schienen empfangen oder per WLAN von
 Ein einfacher Lokdekoder, der einen [DRV8870](http://www.ti.com/product/DRV8870) als [H-Bridge](Begriff-H-Bridge) nutzt.
 Bedingt durch die Bauform des DRV8870 nicht so ganz einfach zu löten.
 
-[Weitere Informationen](http://gartenbahn-45-mm.phpbb8.de/allgemein-f29/lok-akku-und-wlan-nahtlose-z21-integration-t8336-15.html#p105953)
-
-[Konfigfile, Befehle von einer Z21-Zentrale](https://github.com/littleyoda/littleyoda-DCC-Decoder/blob/master/Config-Templates/LocoPWM%20DRV8860%20Platine/config.json)
-
-[Konfigfile, inkl. Z21 Simulation](https://github.com/littleyoda/littleyoda-DCC-Decoder/tree/master/Config-Templates/LocoPWMwithSimulatesZ21)
+[Mehr Informationen](USECASE_Lokdekoder_DRV8870)
 
 # WLAN nach DCC Decoder
 Ein Deocder, der ein DCC Signal generiert, mit denen klassische DCC-Decoder betrieben werden kann.
