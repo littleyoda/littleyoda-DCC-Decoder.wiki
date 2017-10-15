@@ -61,10 +61,12 @@ Zwei Gründe (wovon ich aber nur den ersten wirklich teile)
 
 ## Prototypen
 
-Da Julian zur Zeit ausgelastet ist und mich das Technische interessierte, habe ich um die Sourcen gebeten, damit ich es in mein Framework integrieren kann. Nach einigen frustrierenden Abenden habe ich vor ein paar Tagen endlich einen Prototypen zum laufen gebracht und der Motorblock reagierte endlich auf die generierten DCC-Befehle.
+Da Julian Zimmermann, der diesen Ansatz im Spassbahn-Forum [vorgestellt](http://www.spassbahn.de/forum/index.php?thread/11462-spa%C3%9Flan-topfschlagen-im-minenfeld/&postID=117854) hatte, keine Zeit hatte ihn zu verfeinern und mich das Technische interessierte, habe ich ihn um die Sourcen gebeten, damit ich es in mein Framework integrieren kann. Nach einigen frustrierenden Abenden habe ich einen Prototypen zum laufen gebracht: Der Motorblock reagierte endlich auf die generierten DCC-Befehle.
 
 
-<kbd>![](https://www.open4me.de/my-content/20170708_DCC_Generator.jpg)</kbd>
+<kbd>
+![](https://www.open4me.de/my-content/20170708_DCC_Generator.jpg)
+</kbd>
 
 [Entwicklungsgeschichte](http://gartenbahntechnik.de/forum/viewtopic.php?f=22&t=418)
 
