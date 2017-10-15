@@ -9,7 +9,9 @@ Z21 App oder Wlan-Maus => WLAN => ESP8266 => H-Bridge => DCC-Signal => DCC-Decod
 Es ist darauf zu achten, dass die H-Bridge ausreichend dimensioniert ist. Im Spassbahn-Forum gab es die Diskussion, ob die H-Bridge überhaupt so stark sein muss oder ob es nicht ausreichen würde, den Decoder über den PowerPack-Eingang zu versorgen und eine "schwache" H-Bridge zu nutzen. (Diesen Test überlasse ich gerne anderen Personen) 
 
 ## Funktionsumfang
-* Generiert ein DCC-Signal
+* Generiert ein DCC-Signal mit
+    * 128 Fahrstufen
+    * 28 Funktionstasten
 
 
 ## Ansteuerung
@@ -66,4 +68,11 @@ Da Julian zur Zeit ausgelastet ist und mich das Technische interessierte, habe i
 
 [Entwicklungsgeschichte](http://gartenbahntechnik.de/forum/viewtopic.php?f=22&t=418)
 
+
+## Erste Praxismodell
+Zoltan hat diesen Ansatz in seiner Harzkamel eingebaut.
+
+Im Garten Bahn Forum hat er den Einbau [dokumentiert](http://www.gbforum.de/viewtopic.php?f=17&t=1087).
+
+[![Harzkamel](https://img.youtube.com/vi/voZzVlcHkOM/0.jpg)](https://www.youtube.com/watch?v=voZzVlcHkOM)
 
