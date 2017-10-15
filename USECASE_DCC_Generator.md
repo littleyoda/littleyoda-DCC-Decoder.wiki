@@ -64,15 +64,21 @@ Zwei Gründe (wovon ich aber nur den ersten wirklich teile)
 Da Julian zur Zeit ausgelastet ist und mich das Technische interessierte, habe ich um die Sourcen gebeten, damit ich es in mein Framework integrieren kann. Nach einigen frustrierenden Abenden habe ich vor ein paar Tagen endlich einen Prototypen zum laufen gebracht und der Motorblock reagierte endlich auf die generierten DCC-Befehle.
 
 
-<kbd>![](http://www.open4me.de/my-content/20170708_DCC_Generator.jpg)</kbd>
+<kbd>![](https://www.open4me.de/my-content/20170708_DCC_Generator.jpg)</kbd>
 
 [Entwicklungsgeschichte](http://gartenbahntechnik.de/forum/viewtopic.php?f=22&t=418)
 
 
-## Erste Praxismodell
+## Erster Praxiseinsatz
 Zoltan hat diesen Ansatz in seiner Harzkamel eingebaut.
 
 Im Garten Bahn Forum hat er den Einbau [dokumentiert](http://www.gbforum.de/viewtopic.php?f=17&t=1087).
 
 [![Harzkamel](https://img.youtube.com/vi/voZzVlcHkOM/0.jpg)](https://www.youtube.com/watch?v=voZzVlcHkOM)
 
+Bestandteile:
+* Nodemcu-Board
+* L293D-Platine
+* Widerstände + Transistor
+* 4 16850 Akkus
+* ESU LokSound 4 XL 
