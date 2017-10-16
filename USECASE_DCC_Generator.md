@@ -76,8 +76,8 @@ Im Garten Bahn Forum hat er den Einbau [dokumentiert](http://www.gbforum.de/view
 
 [![Harzkamel](https://img.youtube.com/vi/voZzVlcHkOM/0.jpg)](https://www.youtube.com/watch?v=voZzVlcHkOM)
 
-<kbd>![](img/DCC_Generator1.jpg)</kbd>
-<kbd>![](img/DCC_Generator2.jpg)</kbd>
+<kbd>![](img/DCC_Generator1.jpg)Copyright by Zoltan Egyed</kbd>
+<kbd>![](img/DCC_Generator2.jpg)Copyright by Zoltan Egyed</kbd>
 
 Bestandteile:
 * Nodemcu-Board
