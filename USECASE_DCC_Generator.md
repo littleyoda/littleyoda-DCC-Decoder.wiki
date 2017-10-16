@@ -76,9 +76,16 @@ Im Garten Bahn Forum hat er den Einbau [dokumentiert](http://www.gbforum.de/view
 
 [![Harzkamel](https://img.youtube.com/vi/voZzVlcHkOM/0.jpg)](https://www.youtube.com/watch?v=voZzVlcHkOM)
 
+<kbd>![](img/DCC_Generator1.jpg)</kbd>
+<kbd>![](img/DCC_Generator2.jpg)</kbd>
+
 Bestandteile:
 * Nodemcu-Board
 * L293D-Platine
 * Widerstände + Transistor
 * 4 16850 Akkus
 * ESU LokSound 4 XL 
+
+## Mögliche Weiterentwicklungen
+Entwicklung einer Platine mit zwei [H-Bridge](Begriff-H-Bridge) vom Typ [DRV8870](http://www.ti.com/product/DRV8870) zur Reduzierung des Platzbedarfes. 
+
