@@ -23,6 +23,10 @@ Bedingt durch die Bauform des DRV8870 nicht so ganz einfach zu löten.
 
 [Mehr Informationen](USECASE_Lokdekoder_DRV8870)
 
+# Lokdekoder (BTS7960)
+ein einfacher Lokdekoder, der eine BTS7960 Platine als [H-Bridge](Begriff-H-Bridge) nutzt.  
+[Mehr Informationen](USECASE_Lokdekoder_BTS7960) 
+
 # WLAN nach DCC Decoder
 Ein Deocder, der ein DCC Signal generiert, mit denen klassische DCC-Decoder betrieben werden kann.
 Sinnvoll, wenn man auf die Funktionalität von klassischen DCC-Decodern (Sound, ...) nicht verzichten will, aber DCC über Schienen nicht nutzen will.
