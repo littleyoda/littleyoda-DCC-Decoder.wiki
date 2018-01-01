@@ -7,7 +7,7 @@ Die folgenden Platinen bzw. Schaltungsaufbauten sind im Laufe der Zeit entstande
 Ein einfacher Weichendecoder, der zwei Weichenmotoren ansteuern kann.
 Die Befehle werden entweder per DCC von den Schienen empfangen oder per WLAN von einer Z21.
 
-[Weitere Informationen](http://spurg.open4me.de/wordpress/784/Weichendecoder)
+[Weitere Informationen](Weichendekoder)
 
 [Konfigfile](https://github.com/littleyoda/littleyoda-DCC-Decoder/tree/master/Config-Templates/WeichenDecoder)
 

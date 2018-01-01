@@ -62,5 +62,5 @@ Um bei evtl. Problemen vorbereitet zu sein, solltet ihr jetzt versuchen, über P
 Weitere Informationen über die Debug-Schnittstelle finden sich [hier](DebugSerial)
 
 # Konfigurieren
-In diesem Zustand kann der ESP8266 noch nicht viel. Als nächstes muss die Konfigurations-Datei hochgeladen werden. Die Konfiguration ist von dem (Einsatzzweck)[Platine] abhängig. 
+In diesem Zustand kann der ESP8266 noch nicht viel. Als nächstes muss die Konfigurations-Datei hochgeladen werden. Die Konfiguration ist von dem [Einsatzzweck](Platine) abhängig. 
 Die jeweilige Konfigurationsdatei (config.json) muss dann analog zu den css.css und milligram.min.css hochgeladen werden. Anschließend muss der Prozessor neu gestartet werden.
