@@ -5,7 +5,7 @@ Die Seite soll euch bei den ersten Schritten unterstützen.
 # Hardware
 Für die ersten Schritte, benötigt ihr eine ESP8266-Platine und ein passenden USB-Kabel.
 
-Ich empfehle entweder den [Nodemcu V2(*)](http://s.click.aliexpress.com/e/rnqr7AI) oder den [D1 Mini(*)](http://s.click.aliexpress.com/e/nuzRzJ2), die für wenige Euros in Asien bestellt werden können. Je nach Verwendungszweck sind die [Platinen](Platinen) mal auf den Nodemcu und mal auf den D1 Mini auslegt.
+Ich empfehle entweder den [Nodemcu V2(*)](http://s.click.aliexpress.com/e/rnqr7AI) oder den [D1 Mini(*)](http://s.click.aliexpress.com/e/nuzRzJ2), die für wenige Euros in Asien bestellt werden können. Je nach Verwendungszweck sind die [Platinen](Platinen) mal auf den Nodemcu und mal auf den D1 Mini oder auf ein anderes Modell auslegt.
 
 # Software
 Sofern ihr nicht selber am Framework [entwickelt](Entwicklungsumgebung) wollt, braucht ihr zum einen ein Programm zu Flashen (also zum Übertragen des Codes auf den ESP8266) und ein Programm mit dem ihr die Debug-Ausgabe des Boards euch anzeigen lassen kann.

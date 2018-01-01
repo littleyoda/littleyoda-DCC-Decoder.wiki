@@ -1,6 +1,6 @@
 # Entwicklungsumgebung
 
-Sofern auch die [fertig kompilierten Dateien](https://github.com/littleyoda/littleyoda-DCC-Decoder/releases) nicht reichen oder ihr selber entwickelt möchtet, benötigt ihr eine Entwicklungsumgebung.
+Sofern euch die [fertig kompilierten Dateien](https://github.com/littleyoda/littleyoda-DCC-Decoder/releases) nicht reichen oder ihr selber entwickelt möchtet, benötigt ihr eine Entwicklungsumgebung.
 
 Die ArduinoIDE reicht für das kompilieren dieses Frameworks zwar aus, wirklich Spaß damit ein Projekt dieser Größe zu bearbeiten macht es aber nicht. Ich empfehle dann Eclipse aus Entwicklungsumgebung.
 
@@ -44,7 +44,7 @@ Unter "Werkzeuge/Board" muss das passende ESP8266 ausgewählt werden
 	| LinkedList | 1.2.3 |
 	| Adafruit_MCP23017 | 1.0.1 |
      
-Diese Versionen geben den letzten erfolgreich getesteten Stand an
+Diese Versionen geben den letzten erfolgreich getesteten Stand an. Neue Versionen werden wahrscheinlich auch funktionieren, aber sie sind nicht getestet.
     
 ### Projekt auschecken
 TODO

@@ -1,1 +1,3 @@
-Welcome to the littleyoda-DCC-Decoder wiki!
+Willkomem im littleyoda-DCC-Decoder wiki!
+
+
