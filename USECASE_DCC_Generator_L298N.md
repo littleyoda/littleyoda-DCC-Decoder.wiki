@@ -13,9 +13,17 @@ Natürlich können auch andere H-Bridge genutzt werden. Hier muss ggf. noch eine
 
 ![](https://www.open4me.de/my-content/20170708_DCC_Generator.jpg)
 
+## Ansteuerung
+
+Die Lösung kann über 2 Wege gesteuert werden:
+
+* Der Decoder kann sich über WLAN mit einer Z21 verbinden und von dort die Befehle erhalten.
+* Der Decoder kann eine Z21 simulieren und ein WLAN-Netz aufspannen.
+   Anschließend kann man den Decoder direkt und ohne die Notwendigkeit einer Z21 ansteuern. Die Z21-App oder die WLAN-Maus kann zur Steuerung genutzt werden.
 
 
-## Erster Praxiseinsatz
+
+## Nutzungsbeispeile
 Zoltan hat diesen Ansatz in seiner Harzkamel eingebaut.
 
 Im Garten Bahn Forum hat er den Einbau [dokumentiert](http://www.gbforum.de/viewtopic.php?f=17&t=1087).
@@ -33,3 +41,6 @@ Bestandteile:
 * ESU LokSound 4 XL 
 
  
+## Technischer Hintergrund
+
+siehe [DCC Generator](USECASE_DCC_Generator)
