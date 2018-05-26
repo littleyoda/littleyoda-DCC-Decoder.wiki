@@ -1,9 +1,7 @@
 Ein Hinweis vorab: 
 Fertige Dekoder oder Bausätze biete ich aus rechtlichen Gründen nicht an. Platinen könnt ihr, so lange der Vorrat reicht, bei mir gegen Unkostenbeitrag + Porto erhalten und ich bin gerne bereit euch Bezugsquellen für die einzelnen Bauteile zu nennen, wenn es hier Probleme gibt.
 
-Die folgenden Platinen bzw. Schaltungsaufbauten sind im Laufe der Zeit
-entstanden. Eine Übersicht über die verschiedenen Entwicklungsstränge kann
-[hier](img/Entwicklungsgeschichte.svg) gefunden werden.
+Hier einige Beispiele
 
 # Weichendecoder
 Ein einfacher Weichendecoder, der zwei Weichenmotoren ansteuern kann.
@@ -36,3 +34,9 @@ Sinnvoll, wenn man auf die Funktionalität von klassischen DCC-Decodern (Sound, 
 [Mehr Informationen](USECASE_DCC_Generator)<br>
 [L298N-Bridge](USECASE_DCC_Generator_L298N)<br>
 [DRV8870](USECASE_DCC_Generator_DRV8870)
+
+# Entwicklungsgeschichte
+Eine Übersicht über die verschiedenen Entwicklungsstränge, die im Laufe der Zeit entstanden sind:
+<kbd>![](img/Entwicklungsgeschichte.svg)</kbd>
+
+Für einige Entwicklungsschritte sind weitere Informationen verlinkt.
