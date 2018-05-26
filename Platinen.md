@@ -37,6 +37,5 @@ Sinnvoll, wenn man auf die Funktionalität von klassischen DCC-Decodern (Sound, 
 
 # Entwicklungsgeschichte
 Eine Übersicht über die verschiedenen Entwicklungsstränge, die im Laufe der Zeit entstanden sind:
-![Alt text](https://raw.githubusercontent.com/wiki/littleyoda/littleyoda-DCC-Decoder/img/Entwicklungsgeschichte.svg?sanitize=true)
-
+[Entwicklungsstränge](https://raw.githubusercontent.com/wiki/littleyoda/littleyoda-DCC-Decoder/img/Entwicklungsgeschichte.svg?sanitize=true)
 Für einige Entwicklungsschritte sind weitere Informationen verlinkt.
