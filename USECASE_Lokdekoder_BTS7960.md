@@ -3,9 +3,6 @@
 Für diesen Lokdekoder wird eine fertige [H-Bridge](Begriff-H-Bridge) vom Typ BTS7960 genutzt. Diese H-Bridge ist ausreichend, um z.B. eine Piko-Lok mit zwei Motoren anzutreiben.
 
 
-
-
-
 ## Funktionsumfang
 
 

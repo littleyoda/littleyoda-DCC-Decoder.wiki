@@ -1,8 +1,8 @@
 # DCC Generierung
 
-In diesem Fall erzeugt der ESP8266 mit Hilfe einer [H-Bridge](Begriff-H-Bridge) ein DCC-Signal mit welchem ein normaler DCC-Decoder gesteuert werden kann.
+In diesem Fall erzeugt der ESP8266 mit Hilfe einer [H-Bridge](Begriff-H-Bridge) ein DCC-Signal mit welchem ein normaler DCC-Decoder angesteuert werden kann.
 
-Die Befehlen können z.B. per WLAN an den ESP8266 verschickt werden, dieser generiert ein DCC-Signal für eine H-Bridge. Mit diesem DCC-Signal wird dann ein klassischer DCC-Decoder angesteuert, der dann den Motor regelt.
+Die Befehle können z.B. per WLAN an den ESP8266 verschickt werden und dieser generiert ein DCC-Signal für eine H-Bridge. Mit diesem DCC-Signal wird dann ein klassischer DCC-Decoder angesteuert, der dann den Motor regelt.
 
 Z21 App oder Wlan-Maus => WLAN => ESP8266 => H-Bridge => DCC-Signal => DCC-Decoder => Motor / Sound
 
@@ -34,18 +34,18 @@ Zwei Gründe (wovon ich aber nur den ersten wirklich teile)
     * 128 Fahrstufen
     * 28 Funktionstasten
     
-## Hardware
+## Anwendungsfälle
 [L298N](USECASE_DCC_Generator_L298N)
 [DRV8870](USECASE_DCC_Generator_DRV8870)
 
 
-
 ## Technischer Hintergrund
 
+### SPI 
 Das Signal wird im ESP8266 über den SPI-Ausgang erzeugt. Dieser Ausgang hat einen Hardware-Buffer, so dass sichergestellt ist, dass das DCC-Timing eingehalten wird. Es wird also immer ein DCC-Paket erzeugt, in das notwendige SPI-Format gewandelt und anschließend in den Hardware-Buffer geschrieben. Bei den ersten Tests stellt sich heraus, dass die SPI-Library beim Senden so lange blockiert, bis das Paket komplett verschickt wurde. Außerdem belegte die Library direkt drei GPIO für MISO, MOSI, SCK. Aus diesem Grund wurde die SPI-Library an die Bedürfnisse dieses Frameworks angepasst. Jetzt wird im einfachsten Fall nur noch ein Pin (13 bzw. D7) genutzt. Dieser Pin ist fest, da er der einzige nutzbare Pin mit Hardware-mäßiger SPI Unterstützung ist.
 
-"Halbes" DCC
-An D7 liegt aber nur eine Art "positive Halbwelle" des DCC-Signales an. (siehe das erste Signal in der folgenden Grafik).
+### "Halbes" DCC
+An D7 liegt aber nur eine Art "positive Halbwelle" des DCC-Signales an. 
 Da das DCC-Signal aber eine Wechselspannung ist, wird auch noch "negative Halbwelle" benötigt. Diese Halbwelle wird aus dem Signal von D7 durch einen Transistor erzeugt, der das Signal invertiert (siehe zweites Signal).
 Es werden DCC-Paketen für die Geschwindigkeit und Richtung erzeugt, sowie Pakete für den Zustand von F0 bis F28.
 
@@ -56,3 +56,4 @@ Da Julian Zimmermann, der diesen Ansatz im Spassbahn-Forum [vorgestellt](http://
 
 [Entwicklungsgeschichte](http://gartenbahntechnik.de/viewtopic.php?f=22&t=418)
 
+Aus diesem Prototypen haben sie die oben genannten Schaltungen entwickelt.
