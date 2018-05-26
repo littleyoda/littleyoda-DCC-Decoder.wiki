@@ -37,6 +37,6 @@ Sinnvoll, wenn man auf die Funktionalität von klassischen DCC-Decodern (Sound, 
 
 # Entwicklungsgeschichte
 Eine Übersicht über die verschiedenen Entwicklungsstränge, die im Laufe der Zeit entstanden sind:
-<kbd>![](img/Entwicklungsgeschichte.svg)</kbd>
+<kbd>![](img/Entwicklungsgeschichte.svg?sanitize=true)</kbd>
 
 Für einige Entwicklungsschritte sind weitere Informationen verlinkt.
